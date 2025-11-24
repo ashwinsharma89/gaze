@@ -1,0 +1,21 @@
+{
+  "incident_id": "3635ab44-cd66-4012-bce0-b6b3479f0abc",
+  "label": "not_a_fall",
+  "category": "normal_movement",
+  "reason": "Person was just sitting down on chair, not falling. Normal controlled movement.",
+  "video_path": "tests\\fixtures\\videos\\1.mp4",
+  "timestamp": 5.0,
+  "frames": [
+    150,
+    158,
+    166
+  ],
+  "evidence_paths": [
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\3635ab44-cd66-4012-bce0-b6b3479f0abc\\fall_snapshot_1_20251113_194848_frame150.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\3635ab44-cd66-4012-bce0-b6b3479f0abc\\fall_snapshot_2_20251113_194848_frame158.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\3635ab44-cd66-4012-bce0-b6b3479f0abc\\fall_snapshot_3_20251113_194848_frame166.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\3635ab44-cd66-4012-bce0-b6b3479f0abc\\fall_snapshot_4_20251113_194848_frame174.jpg"
+  ],
+  "operator_notes": "Clear false positive. Person in full control. Update model to recognize sitting motion.",
+  "created_at": "2025-11-13T14:18:48.666357"
+}

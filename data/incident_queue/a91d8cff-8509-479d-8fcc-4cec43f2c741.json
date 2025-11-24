@@ -1,0 +1,19 @@
+{
+  "queue_id": "fe3928a7-64bc-4a8e-83a7-2703c0a90c32",
+  "incident_id": "a91d8cff-8509-479d-8fcc-4cec43f2c741",
+  "severity_score": 75,
+  "priority": 3,
+  "status": "pending",
+  "assigned_operator": null,
+  "evidence_paths": [
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\a91d8cff-8509-479d-8fcc-4cec43f2c741\\fall_snapshot_1_20251113_195535_frame150.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\a91d8cff-8509-479d-8fcc-4cec43f2c741\\fall_snapshot_2_20251113_195535_frame158.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\a91d8cff-8509-479d-8fcc-4cec43f2c741\\fall_snapshot_3_20251113_195535_frame166.jpg",
+    "C:\\Users\\asharm08\\OneDrive - dentsu\\Desktop\\windsurf\\storage\\Guardian Gaze\\logs\\snips\\a91d8cff-8509-479d-8fcc-4cec43f2c741\\fall_snapshot_4_20251113_195535_frame174.jpg"
+  ],
+  "video_clip_path": "tests\\fixtures\\videos\\1.mp4",
+  "queued_at": "2025-11-13T14:25:35.633975",
+  "assigned_at": null,
+  "completed_at": null,
+  "time_in_queue_seconds": null
+}
